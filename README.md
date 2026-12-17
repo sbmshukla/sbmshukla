@@ -77,4 +77,41 @@ Most developers hand off at the API boundary. I own the **entire product lifecyc
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Native Android & Real-Time**
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+
+**DevOps, Payments & Automation**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=3395FF)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+![Shubham Shukla's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sbmshukla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f59e0b&icon_color=38bdf8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sbmshukla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f59e0b)
+
+</div>
+
+---
+
+## 📬 Let's Connect
+
+- 🌐 **Portfolio:** [sbmshukla-portfolio.onrender.com](https://sbmshukla-portfolio.onrender.com) *(My official developer portfolio)*
+- 💼 **LinkedIn:** [linkedin.com/in/shubham-shukla-9727231ba](https://www.linkedin.com/in/shubham-shukla-9727231ba/)
+- 📧 **Email:** [sbmshukla17@gmail.com](mailto:sbmshukla17@gmail.com)
+- 📞 **Phone / WhatsApp:** `+91 92651 82934`
+- 📍 **Location:** Ahmedabad, Gujarat, India *(Immediate Joiner & Freelance SaaS Builder)*
