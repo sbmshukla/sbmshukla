@@ -7,6 +7,7 @@
 
 Based in **Ahmedabad, Gujarat, India** • **3+ Years Experience** • Open to **Full-Time Roles & End-to-End SaaS Collaborations**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-sbmshukla--portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://sbmshukla-portfolio.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shubham--shukla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-shukla-9727231ba/)
 [![Email](https://img.shields.io/badge/Email-sbmshukla17%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbmshukla17@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-sbmshukla-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sbmshukla)
@@ -18,7 +19,7 @@ Based in **Ahmedabad, Gujarat, India** • **3+ Years Experience** • Open to *
 
 ## 👨‍💻 About Me
 
-Most developers hand off at the API boundary. I own the **entire product lifecycle**—from multi-tenant database schemas and async FastAPI services to React Native mobile builds, custom Admin Panels, Next.js storefronts, and cloud CI/CD.
+Most developers hand off at the API boundary. I own the **entire product lifecycle**—from multi-tenant database schemas and async FastAPI services to React Native mobile builds, custom Admin Panels, Next.js storefronts, and cloud CI/CD. Explore my work on my [portfolio](https://sbmshukla-portfolio.onrender.com).
 
 - 🚀 **Freelance Full-Stack Software Engineer (`09/2024 – Present`)** — Independently architecting and shipping multi-surface SaaS ecosystems like **Calendiq** and **Bloomly** (in development), complete with rotating JWT refresh tokens, 4-tier RBAC, Redis rate limiting, Razorpay payments, and Pytest integration suites.
 - 📱 **Ex–Mobile Team Lead at TGC – The Growth Co. (`04/2023 – 09/2024`)** — Led Android engineering (Java & Kotlin) for **VersaTribe**, integrating AI-driven analytics, REST APIs, and real-time **VoIP / WebRTC** communication.
@@ -76,40 +77,4 @@ Most developers hand off at the API boundary. I own the **entire product lifecyc
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Native Android & Real-Time**
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-
-**DevOps, Payments & Automation**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=3395FF)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-![Shubham Shukla's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sbmshukla&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f59e0b&icon_color=38bdf8)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sbmshukla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f59e0b)
-
-</div>
-
----
-
-## 📬 Let's Connect
-
-- 💼 **LinkedIn:** [linkedin.com/in/shubham-shukla-9727231ba](https://www.linkedin.com/in/shubham-shukla-9727231ba/)
-- 📧 **Email:** [sbmshukla17@gmail.com](mailto:sbmshukla17@gmail.com)
-- 📞 **Phone / WhatsApp:** `+91 92651 82934`
-- 📍 **Location:** Ahmedabad, Gujarat, India *(Immediate Joiner & Freelance SaaS Builder)*
+![React Native](
