@@ -7,15 +7,6 @@
 
 Based in **Ahmedabad, Gujarat, India** • **3+ Years Experience** • Open to **Full-Time Roles & End-to-End SaaS Collaborations**
 
-[![LinkedIn](https://img.sh<div align="center">
-
-# Hi, I'm Shubham Shukla 👋
-
-### Shipping Complete SaaS Zero → Production
-**Freelance Full-Stack Software Developer • Mobile & Backend Architect**
-
-Based in **Ahmedabad, Gujarat, India** • **3+ Years Experience** • Open to **Full-Time Roles & End-to-End SaaS Collaborations**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shubham--shukla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-shukla-9727231ba/)
 [![Email](https://img.shields.io/badge/Email-sbmshukla17%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbmshukla17@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-sbmshukla-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sbmshukla)
